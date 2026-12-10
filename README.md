@@ -1,0 +1,3 @@
+# Tibco Statistica
+
+Windows reference.
