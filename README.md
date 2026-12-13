@@ -119,3 +119,4 @@ Enterprise deployments use a license server model, where client machines check o
 Tibco, Statistica, and related marks are trademarks or registered trademarks of Tibco Software Inc. or its subsidiaries. This page is an independent reference for the Windows desktop edition and is not affiliated with or endorsed by Tibco.
 
 <!-- m:b12da64840 -->
+
